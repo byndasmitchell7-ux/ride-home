@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Ride Home</title>
+<meta name="claude:search" content="A daily news podcast page: play each episode, read a short written summary with tap-to-play times, search every past episode, and leave notes for the next show. Styled like a sunset highway poster in coral and plum.">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#ff6a4d" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#b53a35" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-title" content="Ride Home"><link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chivo:wght@400;600;900&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff4ef,#21101f);--ink:light-dark(#2b1230,#ffe9e0);--sky:light-dark(#ff6a4d,#b53a35);--soft:light-dark(#6d4a68,#d9b3bd);--card:light-dark(#ffffff,#321a33);--hit:light-dark(#b3261e,#ff8f78);--line:color-mix(in srgb,var(--ink) 18%,transparent)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Chivo,system-ui,sans-serif;overflow-x:clip;padding-bottom:132px}
+main,.t{max-width:760px;margin:auto;padding:0 18px}
+header{background:var(--sky);color:light-dark(#2b1230,#ffe9e0);overflow:hidden}
+header svg{display:block;overflow:visible;width:100%;height:auto;max-height:300px}
+.t{position:relative;z-index:1;padding-top:26px}
+.t p{font-weight:600;margin:0}
+h1{font-size:clamp(38px,10vw,60px);font-weight:900;line-height:1;margin:0 0 8px;letter-spacing:-.02em}
+h2{font-size:26px;font-weight:900;line-height:1.15;margin:40px 0 6px}
+h3{font-size:17px;font-weight:600;line-height:1.35;margin:0}
+p{margin:0 0 12px}
+.s{color:var(--soft)}
+button,.b{font:600 16px Chivo,system-ui,sans-serif;min-height:44px;border-radius:10px;border:2px solid var(--ink);background:none;color:var(--ink);padding:8px 16px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+button.on,button.go{background:var(--ink);color:var(--bg)}
+button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid var(--hit);outline-offset:2px}
+[hidden]{display:none!important}
+.r{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+ul{list-style:none;padding:0;margin:14px 0}
+#sum li,#hits li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:4px 12px;padding:14px 0;border-top:1px solid var(--line)}
+#sum .at,#hits .at{border:0;padding:0;min-height:44px;margin-top:-10px;align-self:start;color:var(--hit);font-variant-numeric:tabular-nums;justify-content:flex-start}
+#sum p,#hits p{margin:4px 0 0}
+#sum li.now h3{color:var(--hit)}
+#sum a,#feed a{color:var(--hit)}
+#old button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;width:100%;text-align:left;border:0;border-top:1px solid var(--line);border-radius:0;padding:14px 0;font-weight:400}
+#old b{font-weight:600}#old .s{grid-column:1}
+input,textarea{width:100%;font:16px/1.5 Chivo,system-ui,sans-serif;color:var(--ink);background:var(--card);border:2px solid var(--ink);border-radius:10px;padding:10px 12px}
+textarea{min-height:96px}
+#nl li{padding:10px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#nl b{color:var(--hit)}
+#bar{position:fixed;inset:auto 0 0;background:#3a1740;color:#ffe9e0;z-index:5}
+#bar div{max-width:760px;margin:auto;padding:10px 18px 12px;display:grid;grid-template-columns:auto auto auto minmax(0,1fr) auto;gap:6px 10px;align-items:center}
+#bar button{border-color:#ffd3c2;color:#ffe9e0;padding:8px 12px;justify-content:center;font-variant-numeric:tabular-nums}
+#bar #pp{background:#ffd3c2;color:#3a1740;min-width:84px}
+#bar span{font-size:14px;text-align:right;font-variant-numeric:tabular-nums}
+#seek{grid-column:1/-1;padding:0;border:0;background:none;accent-color:#ff9a80;height:24px}
+@media (min-width:700px){header svg{margin-top:14px}}@media (min-width:1000px){.t{max-width:none;padding-left:5vw}header svg{margin-top:0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<header><div class="t"><h1>The Ride Home</h1><p>Your daily news, with Maya and Jack</p></div>
+<svg viewBox="0 0 800 270" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A car driving toward a setting sun on an open highway"><circle cx="400" cy="150" r="96" fill="#ffd3c2"/><path d="M0 172Q120 118 250 158T520 150T800 140V270H0Z" fill="#8f2f45"/><path d="M0 196Q200 168 400 180T800 176V270H0Z" fill="#5e1f45"/><path d="M386 182H414L640 270H160Z" fill="#3a1740"/><path d="M398 188h4l2 12h-8zM395 208h10l4 20h-18zM389 238h22l8 32h-38z" fill="#ffd3c2"/><g transform="translate(462 206)"><path d="M8 18L18 2H54L64 18Z" fill="#2b1230"/><path d="M14 17L22 6H50L58 17Z" fill="#ff9a80"/><rect x="2" y="17" width="68" height="22" rx="6" fill="#fff4ef"/><rect x="7" y="22" width="12" height="7" rx="3" fill="#e0322a"/><rect x="53" y="22" width="12" height="7" rx="3" fill="#e0322a"/><rect x="8" y="37" width="13" height="10" rx="3" fill="#160818"/><rect x="51" y="37" width="13" height="10" rx="3" fill="#160818"/></g></svg></header>
+<main>
+<section id="ep"><h2 id="d">Loading the latest episode</h2><p class="s" id="len"></p><p id="blurb"></p>
+<div class="r"><button id="dl" class="go" hidden>Save the audio</button><button id="cp">Copy the summary</button></div><p class="s" id="dm" role="status"></p><ul id="sum"></ul></section>
+<section id="find"><h2>Find something from any episode</h2><label class="s" for="q">A name, a show, a place</label><input id="q" type="search" autocomplete="off"><p class="s" id="qn" role="status"></p><ul id="hits"></ul></section>
+<section id="old"><h2>All episodes</h2><ul id="ol"></ul></section>
+<section id="feed" hidden><h2>Get it in your podcast app</h2><p>New episodes show up by themselves each morning. Copy this address first:</p><div class="r"><button id="fc" class="go">Copy the podcast address</button></div><p class="s" id="fm" role="status"></p>
+<p><b>iPhone:</b> open Apple Podcasts, tap Library, tap the three dots, choose “Follow a Show by URL”, and paste it.</p><p><b>Android:</b> open Pocket Casts, tap the search box, and paste it.</p></section>
+<section id="fb" hidden><h2>Notes for the next episode</h2><p class="s">Stories you want, things to drop, jokes that flopped. Claude reads these before making the next show.</p><div class="r" id="who"></div><label for="note" class="s">Your note</label><textarea id="note" maxlength="600"></textarea><div class="r"><button id="send" class="go" disabled>Add note</button></div><p class="s" id="nm" role="status"></p><ul id="nl"></ul></section>
+</main>
+<div id="bar" role="region" aria-label="Player"><div><button id="pp">Play</button><button id="bk" aria-label="Back 15 seconds">−15</button><button id="fw" aria-label="Forward 30 seconds">+30</button><span id="tm">0:00</span><button id="sp" aria-label="Playback speed">1×</button><input id="seek" type="range" min="0" max="1" step="1" value="0" aria-label="Position in the episode"></div></div>
+<audio id="au" preload="metadata"></audio>
+<script type="module">{
+const $=i=>document.getElementById(i),E=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
+const mm=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0'),mem=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch{return null}};
+const C=window.claude,au=$('au');let eps=[],cur=null,db=null,dls=null,who=mem('who')||'',hop=null;
+// an episode: {id,date,length,file,blurb,chapters:[[second,title,summary,[[source,link],...]],...]}. summary and links are optional; file is null once the audio is retired
+const link=([n,u])=>{const a=E('a',n);if(/^https:\/\//.test(u)){a.href=u;a.target='_blank';a.rel='noopener'}return a};
+function item([s,t,x,l],ep,head){const li=E('li'),b=E('button',mm(s),'at'),d=E('div');b.disabled=!ep.file;b.setAttribute('aria-label','Play from '+mm(s)+', '+t);b.onclick=()=>play(ep,s);d.append(E('h3',t));if(head)d.append(E('p',head,'s'));if(x)d.append(E('p',x));if(l?.length){const p=E('p',null,'s');l.forEach((k,i)=>p.append(i?', ':'Read more: ',link(k)));d.append(p)}li.append(b,d);li.dataset.s=s;return li}
+function load(ep,at){hop=at??null;if(au.dataset.id===ep.id){if(hop!=null)au.currentTime=hop;return}au.dataset.id=ep.id;au.src=ep.file;if(hop==null){const p=+mem('at-'+ep.id);if(p>5)hop=p}}
+function play(ep,s){if(cur!==ep){show(ep)}load(ep,s);au.play().catch(()=>{})}
+function show(ep){cur=ep;$('d').textContent=ep.date;$('len').textContent=ep.length+' long'+(ep.file?'':'. The audio for this one is no longer kept, but the summary is.');$('blurb').textContent=ep.blurb||'';$('sum').replaceChildren(...ep.chapters.map(c=>item(c,ep)));$('cp').hidden=!ep.chapters.some(c=>c[2]);$('dm').textContent='';canSave();if(ep.file&&au.paused)load(ep)}
+function canSave(){$('dl').hidden=!(cur?.file&&(dls||!C))}
+function text(ep){return ['The Ride Home, '+ep.date,ep.blurb,...ep.chapters.filter(c=>c[2]).map(c=>mm(c[0])+' '+c[1]+': '+c[2])].filter(Boolean).join('\n\n')}
+const copy=async(t,o,m)=>{try{await navigator.clipboard.writeText(t);o.textContent=m}catch{o.textContent="Copying didn't work here. Press and hold the text to copy it."}};
+$('cp').onclick=()=>copy(text(cur),$('dm'),'Copied. Paste it into a text.');
+$('dl').onclick=async()=>{const n='The Ride Home '+cur.id+'.mp3';if(!dls){const a=E('a');a.href=cur.file;a.download=n;a.click();return}$('dl').disabled=true;$('dm').textContent='Getting the file ready';try{await dls.save({filename:n,data:await(await fetch(cur.file)).blob()});$('dm').textContent=''}catch{$('dm').textContent="The file wasn't saved."}$('dl').disabled=false};
+// player
+au.onloadedmetadata=()=>{$('seek').max=Math.floor(au.duration);if(hop!=null){au.currentTime=hop;hop=null}au.playbackRate=+(mem('speed')||1);tick()};
+function tick(){const t=au.currentTime||0;$('tm').textContent=mm(t)+(au.duration?' / '+mm(au.duration):'');if(document.activeElement!==$('seek')||au.paused===false)$('seek').value=t;$('seek').setAttribute('aria-valuetext',mm(t));if(cur&&au.dataset.id===cur.id){let k=-1;cur.chapters.forEach((c,i)=>{if(c[0]<=t)k=i});[...$('sum').children].forEach((l,i)=>l.classList.toggle('now',i===k&&t>0))}}
+let last=0;au.ontimeupdate=()=>{tick();if(Math.abs(au.currentTime-last)>5){last=au.currentTime;mem('at-'+au.dataset.id,last>au.duration-20?0:Math.floor(last))}};
+au.onplay=au.onpause=()=>{$('pp').textContent=au.paused?'Play':'Pause';const e=eps.find(x=>x.id===au.dataset.id);if(!au.paused&&e&&'mediaSession'in navigator){navigator.mediaSession.metadata=new MediaMetadata({title:e.date,artist:'The Ride Home',artwork:[{src:'icon-512.png',sizes:'512x512',type:'image/png'}]});for(const[a,n]of[['seekbackward',-15],['seekforward',30]])try{navigator.mediaSession.setActionHandler(a,()=>au.currentTime+=n)}catch{}}};
+$('pp').onclick=()=>au.paused?au.play().catch(()=>{}):au.pause();$('bk').onclick=()=>au.currentTime-=15;$('fw').onclick=()=>au.currentTime+=30;$('seek').oninput=()=>{au.currentTime=+$('seek').value};
+const speed=v=>{au.playbackRate=v;mem('speed',v);$('sp').textContent=v+'×'};$('sp').onclick=()=>{const v=[1,1.25,1.5,2],i=v.indexOf(au.playbackRate);speed(v[(i+1)%4])};$('sp').textContent=(mem('speed')||1)+'×';
+// search
+$('q').oninput=()=>{const w=$('q').value.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').split(/\s+/).filter(Boolean),out=[];if(w.join('').length>1)for(const e of eps)for(const c of e.chapters){const h=(c[1]+' '+(c[2]||'')).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');if(w.every(x=>h.includes(x)))out.push(item(c,e,e.date))}$('hits').replaceChildren(...out.slice(0,30));$('qn').textContent=w.join('').length>1?(out.length?out.length+(out.length>1?' stories':' story'):'Nothing found. Try one word.'):''};
+// pages
+function route(top){const e=eps.find(x=>'#'+x.id===location.hash)||eps[0];if(e&&e!==cur){show(e);if(top)$('ep').scrollIntoView()}}
+addEventListener('hashchange',()=>route(true));
+const start=d=>{if(d?.n&&!$('note').value){$('note').value=d.n;can()}if(d?.q){$('q').value=d.q;$('q').oninput()}};
+fetch('episodes.json',{cache:'no-cache'}).then(r=>r.json()).then(j=>{eps=j.episodes;route();$('ol').replaceChildren(...eps.map(e=>{const l=E('li'),b=E('button');b.append(E('b',e.date),E('span',e.length,'s'));b.append(E('span',e.blurb||e.chapters.slice(0,3).map(c=>c[1]).join(', '),'s'));b.onclick=()=>{if(location.hash==='#'+e.id)$('ep').scrollIntoView();else location.hash=e.id};l.append(b);return l}));$('q').oninput();
+ if(!C){$('feed').hidden=false;$('fc').onclick=()=>copy(new URL('feed.xml',location.href).href,$('fm'),'Copied. Now paste it into the podcast app.')}canSave()
+}).catch(()=>{$('d').textContent="The episodes didn't load. Refresh to try again."});
+// notes: only where the page runs inside Claude
+const ppl=['Mitch','Brittani'],can=()=>{$('send').disabled=!(db&&who&&$('note').value.trim())};
+function people(){$('who').replaceChildren(...ppl.map(p=>{const b=E('button',"I'm "+p,p===who?'on':'');b.setAttribute('aria-pressed',p===who);b.onclick=()=>{who=p;mem('who',p);people()};return b}));can()}
+people();$('note').oninput=can;
+$('send').onclick=async()=>{const t=$('note').value.trim();if(!t||!who||!db)return;$('send').disabled=true;try{await db.doc('notes/'+Date.now()+'-'+Math.random().toString(36).slice(2,7)).set({who,text:t,at:new Date().toISOString(),used:false});$('note').value='';$('nm').textContent='Saved.'}catch{$('nm').textContent="That didn't save. You may need Editor access."}can()};
+if(C){C.hot?.snapshot?.(()=>({n:$('note').value,q:$('q').value}));C.hot?.ready?C.hot.ready(start):start(C.hot?.data);
+ C.use?.('downloads').then(d=>{dls=d;canSave()});C.use?.('db').then(d=>{db=d;if(!d)return;$('fb').hidden=false;can();d.collection('notes').onSnapshot(s=>{const a=s.docs.map(x=>x.data()).sort((x,y)=>String(y.at).localeCompare(String(x.at))).slice(0,12);$('nl').replaceChildren(...a.map(n=>{const l=E('li');l.append(E('b',n.who+': '),E('span',n.text),E('span',n.used?' (used)':'','s'));return l}))},()=>{})})}
+}</script></body></html>
