@@ -1,6 +1,280 @@
 {
  "episodes": [
   {
+   "id": "2026-12-30",
+   "date": "Wednesday, December 30",
+   "length": "21:11",
+   "file": "ep/2026-12-30.mp3",
+   "blurb": "The U.S. and Cuba can't agree on whether they're talking, California's storms arrive, and a judge rules on the president's early posts. Plus new state laws, a $15 minimum wage, and The Tea: secret weddings, Wife Swap tonight, and things to do for New Year's.",
+   "chapters": [
+    [
+     0,
+     "Is the U.S. talking to Cuba?",
+     "President Trump says Secretary of State Marco Rubio is delivering American terms to Cuba, sometimes every hour, and that the talks are going extremely well. Cuba's U.N. ambassador, Ernesto Soberón Guzmán, says there have been no talks since Monday's strike. The U.N. Security Council met Tuesday and took no action. As of Tuesday night, Cuba hadn't set a date for American diplomats to leave. Recorded a little after 4 a.m.",
+     [
+      [
+       "ABC News",
+       "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514"
+      ],
+      [
+       "PBS News",
+       "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba"
+      ]
+     ]
+    ],
+    [
+     181,
+     "California's long line of storms",
+     "The high Sierra Nevada could get 6 to 12 feet of snow by Saturday, and some mountain towns could be cut off for up to a week. Los Angeles has evacuation warnings below the hills that burned in the big wildfires, with the worst expected Thursday night into Friday. Organizers say heavy rain, wind and lightning could force them to postpone Friday's Rose Parade.",
+     [
+      [
+       "Fox Weather",
+       "https://www.foxweather.com/weather-news/atmospheric-rivers-slam-california-relentless-downpours-mountain-snow"
+      ]
+     ]
+    ],
+    [
+     249,
+     "Two fighter jets collide in Tucson",
+     "Two Arizona Air National Guard F-16s hit each other on the ground at the Tucson airport on Tuesday and caught fire. Both pilots got out. The airport stayed open, with some delays, and the FAA is investigating."
+    ],
+    [
+     286,
+     "New state laws on Friday",
+     "Illinois judges can decide who gets the pet when roommates split up. California bans the sale of toys with A.I. chatbots for four years, Colorado companies must say when A.I. helps decide on a job, loan or apartment, and larger Washington State hotels can't put out small plastic shampoo bottles unless asked. Connecticut stores must put a weight on helium balloons. More states, including Indiana, start enforcing new Medicaid work rules in January.",
+     [
+      [
+       "AP, on The Business Journal",
+       "https://thebusinessjournal.com/california-new-laws-2027/"
+      ]
+     ]
+    ],
+    [
+     392,
+     "West Michigan weather",
+     "Dry today, upper 30s. Around 40 on New Year's Eve, with a possible light shower or a few flakes in the afternoon. Some spots up north could get 2 or 3 inches by Friday."
+    ],
+    [
+     417,
+     "Michigan's minimum wage goes to $15",
+     "It goes up from $13.73 to $15 an hour on Friday, January 1, the biggest raise of any of the 16 states with one. That's about $50 more for a 40-hour week, before taxes.",
+     [
+      [
+       "AP, on The Business Journal",
+       "https://thebusinessjournal.com/california-new-laws-2027/"
+      ]
+     ]
+    ],
+    [
+     435,
+     "Hockey tonight at Van Andel Arena",
+     "The Great Lakes Invitational championship game is tonight, Wednesday, December 30, at 7: Michigan State against Western Michigan. State is going for its third title in a row, without seven players and three coaches who are at the World Junior Championship."
+    ],
+    [
+     473,
+     "Paying for the president's posts first",
+     "A federal judge, J. Paul Oetken, says the president is probably violating the Constitution by letting Wall Street firms pay up to $100,000 a month to get his Truth Social posts milliseconds early. The Intercept and the Freedom of the Press Foundation sued. Nothing has been ordered yet, and arguments continue until January 15. The White House calls the ruling an outrageous intrusion and says it will appeal.",
+     [
+      [
+       "AP, on ABC News",
+       "https://abcnews.com/Business/wireStory/judge-trump-violates-constitution-truth-social-posts-fed-139244590"
+      ]
+     ]
+    ],
+    [
+     575,
+     "A new health care law",
+     "The Health Care Extenders and Improvement Act passed the House 358 to 6. From January 2028, hospitals must post prices for at least 300 common services. It also stops pharmacy benefit managers in Medicaid from charging more than they pay the pharmacy and keeping the difference. A $35 cap on insulin for most people with private insurance was left out. With clips of Tim Walberg and Debbie Dingell, both of Michigan.",
+     [
+      [
+       "Becker's Hospital Review",
+       "https://www.beckershospitalreview.com/hospital-management-administration/trump-signs-healthcare-package-into-law-6-things-to-know/"
+      ],
+      [
+       "U.S. House, December 14",
+       "https://live.house.gov/?date=2026-12-14"
+      ]
+     ]
+    ],
+    [
+     695,
+     "A Christmas break-in at Google",
+     "Somebody used a weak spot involving an employee's login to copy code from two A.I. models, Gemini 4 Hydrogen and Gemini 4 Carbon, on December 24 and 25. Google says there's no sign customer data was reached. Experts say it isn't clear whether the thief got the weights, the part that would let somebody run the models. Our scripts are written by Claude, made by Anthropic, a Google competitor; our voices and theme were made with Google's A.I.",
+     [
+      [
+       "Al Jazeera",
+       "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models"
+      ]
+     ]
+    ],
+    [
+     782,
+     "Free game: The Survivalists",
+     "A desert island survival game where you train monkeys to help you. Usually about $25, and free on the Epic Games Store until 11 a.m. Eastern today, Wednesday, December 30. One more mystery game follows at 11."
+    ],
+    [
+     814,
+     "PlayStation's privacy policy",
+     "Sony's policy says it can use personal information to train A.I. The site Inven Global says it couldn't find a setting to turn that off. The policy started in September.",
+     [
+      [
+       "Gaming Route",
+       "https://gamingroute.com/gaming-news-today-december-29-2026/"
+      ]
+     ]
+    ],
+    [
+     838,
+     "Bing Crosby has the number one album",
+     "A Christmas collection by Bing Crosby, who died in 1977, is the number one album in America. His last one was in January 1958, almost 69 years ago, the longest gap ever. The old record, about 42 years, was Ray Charles's."
+    ],
+    [
+     882,
+     "The Tea: Zendaya and Tom Holland's secret wedding",
+     "In March, her stylist said the wedding had already happened. Tom Holland later said his family knew that A.I. wedding pictures going around were fake, because they'd been at the real one.",
+     [
+      [
+       "The Blast",
+       "https://theblast.com/897435/celebrity-weddings-2026"
+      ]
+     ]
+    ],
+    [
+     925,
+     "The Tea: JWoww's surprise wedding",
+     "Jenni \"JWoww\" Farley of Jersey Shore invited everybody to a screening of her movie in June, and it turned out to be her wedding.",
+     [
+      [
+       "The Blast",
+       "https://theblast.com/897435/celebrity-weddings-2026"
+      ]
+     ]
+    ],
+    [
+     940,
+     "The Tea: Paul Wesley and Greg the dog",
+     "The Vampire Diaries actor and Natalie Kuckenburg skipped their big wedding when a spot opened up at the Santa Barbara courthouse. Their dog, Greg, came along.",
+     [
+      [
+       "The Blast",
+       "https://theblast.com/897435/celebrity-weddings-2026"
+      ]
+     ]
+    ],
+    [
+     959,
+     "The Tea: Daisy Kent gets married",
+     "Daisy Kent, from Joey Graziadei's season of The Bachelor, married Thor Herbst on December 19 in Park City, Utah. They lived next door to each other in a dorm at San Diego State, broke up, and got back together after the show. She had turned down The Bachelorette.",
+     [
+      [
+       "Reality TV World",
+       "https://www.realitytvworld.com/news/the-bachelor-alum-daisy-kent-marries-thor-herbst-and-celebrates-first-christmas-as-mrs-36635.php"
+      ]
+     ]
+    ],
+    [
+     1009,
+     "The Tea: Zach Bryan is going to be a dad",
+     "The country singer and his wife, Samantha, are expecting their first child. They got married in Spain last New Year's Eve.",
+     [
+      [
+       "Parade",
+       "https://parade.com/news/country-star-zach-bryan-wife-samantha-make-exciting-family-announcement-days-before-first-anniversary"
+      ]
+     ]
+    ],
+    [
+     1037,
+     "The Tea: Holly Robinson Peete says no to Dancing with the Stars",
+     "The actress from 21 Jump Street and Hangin' with Mr. Cooper says the show has asked her, and her answer is a very polite no, because she has two left feet.",
+     [
+      [
+       "Reality Tea",
+       "https://www.realitytea.com/2026/12/29/holly-robinson-peete-dwts-rejection-dancing-with-the-stars/"
+      ]
+     ]
+    ],
+    [
+     1065,
+     "The Tea: reality TV's year in numbers",
+     "More than 9 million people watched the Dancing with the Stars finale and sent in 86 million votes, the most ever for one episode. People watched 19 billion minutes of Love Island USA this summer. Sharonda Cox won Survivor this fall without a single vote against her.",
+     [
+      [
+       "Memorable TV",
+       "https://www.memorabletv.com/news/reality-tvs-biggest-moments-2026-winners-castings-numbers/"
+      ]
+     ]
+    ],
+    [
+     1110,
+     "The Tea: Wife Swap is back tonight",
+     "Wife Swap: The Real Housewives Edition returns tonight, Wednesday, December 30, at 9 on Bravo, with two episodes. Lisa Barlow from Salt Lake City trades places with a mom of nine in Livingston, Texas.",
+     [
+      [
+       "The Blast",
+       "https://theblast.com/907363/lisa-barlow-recalls-panic-attack-filming-wife-swap/"
+      ]
+     ]
+    ],
+    [
+     1151,
+     "Things to do: New Year's Eve ball drops",
+     "Thursday, December 31. Holland: Eighth Street closes for a ball drop, with a DJ outside from 10 to midnight, free. Grand Haven: the downtown party starts at 8:30, with an early ball drop for kids at 9:30. Both are outside, and a light shower is possible.",
+     [
+      [
+       "Experience Grand Rapids: Holland",
+       "https://www.experiencegr.com/event/nye-holland-ball-drop-presented-by-suburban-inns/101007/"
+      ],
+      [
+       "Ottawa News Network",
+       "https://www.ottawanewsnetwork.org/community-calendar-december-2026/"
+      ]
+     ]
+    ],
+    [
+     1174,
+     "Things to do: Unseen Oceans",
+     "Grand Rapids Public Museum. Last day is Saturday, January 2, 10 to 5. Regular admission is $16 for adults, or $10 for Kent County residents.",
+     [
+      [
+       "Exhibit",
+       "https://www.grpm.org/unseen-oceans/"
+      ],
+      [
+       "Admission",
+       "https://www.grpm.org/admission/"
+      ]
+     ]
+    ],
+    [
+     1191,
+     "Things to do: Enlighten at Meijer Gardens",
+     "A mile-long walk through lights and music. Closed New Year's Eve and New Year's Day, back Saturday, January 2. Go in between 5:30 and 8:30 p.m. Adults $32 for a set time, and 10% off starting Sunday. It runs in rain or snow, and some nights sell out. The last night is January 10.",
+     [
+      [
+       "Meijer Gardens",
+       "https://www.meijergardens.org/enlighten/"
+      ]
+     ]
+    ],
+    [
+     1217,
+     "Things to do: Harlem Globetrotters",
+     "Sunday, January 3, at 2 p.m., Van Andel Arena. You need tickets.",
+     [
+      [
+       "Ticketmaster",
+       "https://www.ticketmaster.com/discover/grand-rapids"
+      ]
+     ]
+    ],
+    [
+     1240,
+     "Theme: made with Google Gemini. Clips: U.S. House of Representatives"
+    ]
+   ]
+  },
+  {
    "id": "2026-12-29",
    "date": "Tuesday, December 29",
    "length": "21:51",
