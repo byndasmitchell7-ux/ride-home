@@ -1,6 +1,212 @@
 {
  "episodes": [
   {
+   "id": "2026-12-31",
+   "date": "Thursday, December 31",
+   "length": "20:29",
+   "file": "ep/2026-12-31.mp3",
+   "blurb": "The Rose Parade moves for the weather, Americans in Cuba are told to consider leaving, and Chinese cars are banned until at least 2042. Plus the odd things America drops on New Year's Eve, and The Tea: two engagements, and the Jonas Brothers in a rare bookstore.",
+   "chapters": [
+    [
+     0,
+     "The Rose Parade moves for the weather",
+     "It's the first time weather has moved the parade in Pasadena, California. The mayor says it will be Saturday, January 2; organizers call that the goal and promised an update at 3 p.m. Eastern today. Around Los Angeles, about 7 inches of rain could fall by Saturday, and up to 16 in the foothills, with the heaviest early Friday. There are evacuation warnings around Pacific Palisades and Malibu, and the city canceled its big downtown New Year's Eve party. The Rose Bowl game is still on for Friday. Recorded a little after 4 a.m.",
+     [
+      [
+       "Reuters, on Business Recorder",
+       "https://www.brecorder.com/news/40456158/flood-avalanche-warnings-posted-as-california-braces-for-year-end-storms"
+      ],
+      [
+       "ABC7 Los Angeles",
+       "https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/entry/20209521/"
+      ]
+     ]
+    ],
+    [
+     109,
+     "Why the storms keep coming",
+     "This is California's third storm since Sunday, with another behind it. Forecasters point to a very strong El Niño. The Sierra Nevada could get up to 12 feet of snow by the weekend. About 90,000 homes and businesses had no power on Wednesday, and crews in San Jose recovered a body from a flooded river; police haven't said if the storm was the cause.",
+     [
+      [
+       "Reuters, on Business Recorder",
+       "https://www.brecorder.com/news/40456158/flood-avalanche-warnings-posted-as-california-braces-for-year-end-storms"
+      ]
+     ]
+    ],
+    [
+     183,
+     "Cuba: Americans told to consider leaving",
+     "The U.S. embassy in Havana told Americans on the island to stay out of sight, think about sheltering in place, and consider leaving. The airport is open and some flights are coming back. A Cuban diplomat told CNN there is no negotiation. The White House sent Congress formal notice of Monday's strike, and Democrats, who take control of Congress on Sunday, plan to try to block more military action. Recorded a little after 4 a.m.",
+     [
+      [
+       "ABC News",
+       "https://abcnews.com/Politics/white-house-sends-war-powers-notification-cuba-congress/story?id=139264663"
+      ]
+     ]
+    ],
+    [
+     259,
+     "No more sending money to Somalia",
+     "The president signed an order banning money transfers from the U.S. to Somalia, including money sent to family. The White House says some of it ends up with the militant group Al Shabab; Reuters says it hasn't offered evidence that this happens routinely. Money from relatives overseas is nearly a quarter of Somalia's economy, Al Jazeera reports."
+    ],
+    [
+     303,
+     "What America drops on New Year's Eve",
+     "An 800-pound peach in Atlanta. A 12-foot MoonPie in Mobile, Alabama, and free slices of a real 55-pound one. A 400-pound Peep in Bethlehem, Pennsylvania. A giant pickle at 7 p.m. in Mount Olive, North Carolina. And in Traverse City, Michigan, a glowing 600-pound cherry; the suggested donation is about $5, for people who don't have enough to eat.",
+     [
+      [
+       "Spectrum News",
+       "https://spectrumlocalnews.com/us/snplus/news/2026/12/30/cities-put-their-own-spin-on-the-new-year-s-eve-ball-drop"
+      ]
+     ]
+    ],
+    [
+     372,
+     "West Michigan weather",
+     "Cloudy tonight, New Year's Eve, with a high around 40 and a small chance of rain or a few flakes late, mostly north of Grand Rapids. FOX 17 says it's one of the warmest Decembers on record here."
+    ],
+    [
+     400,
+     "Michigan State wins the Great Lakes Invitational",
+     "State beat Western Michigan 3 to 2 in overtime at Van Andel Arena. Freshman Ethan Belchetz scored the winner. It's State's third title in a row."
+    ],
+    [
+     419,
+     "Wendy's is buying back 163 restaurants",
+     "They belonged to Meritage, a Grand Rapids company that filed for bankruptcy in September. The price is about $53 million, and two other companies are lined up for 52 more. A bankruptcy judge has to approve it. We haven't seen a list of which local ones are included."
+    ],
+    [
+     453,
+     "Free Christmas tree drop-off",
+     "If you live in the city of Grand Rapids, you can leave a real tree at Riverside, Mackay-Jaycees, Lincoln or Huff park, free, through January 31."
+    ],
+    [
+     478,
+     "Chinese cars are banned until at least 2042",
+     "The president signed the law on Wednesday. It also covers Russia, Iran and North Korea, and the software inside cars. The final House vote was 405 to 7. Critics say it keeps out good, cheap electric cars, and China objects strongly. With clips of John Moolenaar and Debbie Dingell, both of Michigan, and Brett Guthrie of Kentucky.",
+     [
+      [
+       "Reuters, on WTVB",
+       "https://wtvbam.com/2026/12/30/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/"
+      ],
+      [
+       "U.S. House, December 9",
+       "https://live.house.gov/?date=2026-12-09"
+      ]
+     ]
+    ],
+    [
+     597,
+     "Snapchat settles with 39 attorneys general",
+     "Snap will pay about $350 million, and up to $500 million if more states sign on. Michigan is included. For users under 18, the app will blur photos that might show nudity, parents get time limits, kids can turn off streaks, and chats are kept for seven days. Matthew Bergman, a lawyer for families, calls the deal a travesty.",
+     [
+      [
+       "AP, on PBS News",
+       "https://www.pbs.org/newshour/nation/snap-settles-with-dozens-of-states-as-social-media-faces-growing-pushback-from-parents-and-lawmakers"
+      ]
+     ]
+    ],
+    [
+     663,
+     "SpaceX, Grok and Claude",
+     "The New York Times reports that SpaceX engineers secretly used Claude for more than a year to help train their own chatbot, Grok. Elon Musk says the amount was microscopic, and that he cut Anthropic off, not the other way around. Anthropic declined to comment. Our scripts are written by Claude, made by Anthropic.",
+     [
+      [
+       "The Next Web",
+       "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
+      ]
+     ]
+    ],
+    [
+     739,
+     "Anthropic's hidden device check",
+     "From December 15 to 27, the Claude app for computers quietly checked details about some people's machines, without telling them. Anthropic says it was a test to catch fake accounts, that it didn't read chats or files, and that it's off and the data is being deleted. One of its engineers, Addy Osmani, apologized."
+    ],
+    [
+     793,
+     "Free game: Another Crab's Treasure",
+     "You play a hermit crab who wears trash as a shell. Free on the Epic Games Store until 11 a.m. Eastern today, Thursday, December 31. The last mystery game of the year follows."
+    ],
+    [
+     824,
+     "NBA 2K25 loses its online features today",
+     "The online parts of the game end today, December 31."
+    ],
+    [
+     836,
+     "Good news: a woman and a very terrified cat",
+     "Rescuers in California took a boat through the floodwater and brought both of them back to shore. In La Honda, four more people were rescued from three homes, and nobody was hurt."
+    ],
+    [
+     886,
+     "The Tea: Vicki Gunvalson is engaged",
+     "The star of the very first season of The Real Housewives of Orange County is engaged to Michael Smith, after more than four years together. She called it the ultimate \"woo hoo\" moment.",
+     [
+      [
+       "Just Jared",
+       "https://www.justjared.com/2026/12/30/rhoc-star-vicki-gunvalson-engaged-to-michael-smith/"
+      ]
+     ]
+    ],
+    [
+     923,
+     "The Tea: Amelia Gray Hamlin is engaged",
+     "Lisa Rinna's daughter, a model, is engaged to Nicolai Marciano, whose father helped start Guess. He proposed on the beach at sunset. He used to ride the bus to middle school with her big sister.",
+     [
+      [
+       "Yahoo",
+       "https://www.yahoo.com/entertainment/celebrity/articles/lisa-rinna-harry-hamlins-daughter-005105253.html"
+      ]
+     ]
+    ],
+    [
+     975,
+     "The Tea: the Jonas Brothers go book shopping",
+     "Nick Jonas messaged Reid Moon, who owns Moon's Rare Books in Provo, Utah, and the brothers got a private two-hour tour. They saw the first Pokémon cards, early drafts of Star Wars and Elvis Presley's signed Bible. Nick bought a first edition of A Christmas Carol.",
+     [
+      [
+       "Deseret News",
+       "https://www.deseret.com/entertainment/2026/12/30/utah-bookstore-moons-rare-books-attracts-jonas-brothers-andy-serkis-the-chosen-and-millions-of-followers/"
+      ]
+     ]
+    ],
+    [
+     1062,
+     "The Tea: Ronda Rousey is having a boy",
+     "It's her third child with her husband, Travis Browne."
+    ],
+    [
+     1077,
+     "The Tea: the big weddings of 2026",
+     "From Fox News's list: Taylor Swift and Travis Kelce; Miley Cyrus, in Palm Springs; Maya Hawke, on Valentine's Day in Manhattan; and Lainey Wilson and Devlin \"Duck\" Hodges."
+    ],
+    [
+     1114,
+     "The Tea: Dancing with the Stars on tour",
+     "60 shows, starting in late January. Ezra Frech, Amber Glenn, Maura Higgins, Tyler Cameron and Taylor Hanson are making appearances, but not at every stop, so check the date before you buy."
+    ],
+    [
+     1140,
+     "The Tea: two nominations for The Traitors",
+     "Screen Rant's five nominees for best reality show include the American Traitors and the British one with celebrities. The American show is back on January 14 on Peacock."
+    ],
+    [
+     1159,
+     "The Tea: Wife Swap on Peacock",
+     "Both of Wednesday's episodes of Wife Swap: The Real Housewives Edition should be on Peacock today, including Lisa Barlow and the family with nine kids. No spoilers."
+    ],
+    [
+     1170,
+     "The Tea: New Year's Eve on TV",
+     "New Year's Rockin' Eve with Ryan Seacrest is tonight, December 31, at 8 on ABC and Disney+. Lainey Wilson sings right before midnight."
+    ],
+    [
+     1187,
+     "Theme: made with Google Gemini. Clips: U.S. House of Representatives"
+    ]
+   ]
+  },
+  {
    "id": "2026-12-30",
    "date": "Wednesday, December 30",
    "length": "21:11",
