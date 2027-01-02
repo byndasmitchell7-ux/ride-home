@@ -1,6 +1,247 @@
 {
  "episodes": [
   {
+   "id": "2027-01-02",
+   "date": "Saturday, January 2",
+   "length": "20:12",
+   "file": "ep/2027-01-02.mp3",
+   "blurb": "The United States and Israel are back at war with Iran, Los Angeles cleans up in time for a Rose Parade on January 2, and five states declare emergencies over hackers. Plus Michigan's new governor, and The Tea: a Dancing with the Stars pro chases off intruders, and Carl Radke has somebody new.",
+   "chapters": [
+    [
+     0,
+     "The U.S. and Israel strike Iran again",
+     "The president announced the strikes a little after 6 p.m. Eastern on Friday. He says they hit a meeting that included Iran's supreme leader, Mojtaba Khamenei, and puts the odds he was killed at \"50-50, maybe 70-30\"; nobody has confirmed whether he is alive. Iranian state TV confirmed the death of Saeed Jalili, and state media says dozens were killed. Iran fired missiles back at Israel and the Gulf. The president says Iran was plotting assassinations and building chemical weapons; sources told CNN that U.S. intelligence had not found an imminent threat. He has a news conference at 9 a.m. today. Recorded about 4 a.m.",
+     [
+      [
+       "The Times of Israel",
+       "https://www.timesofisrael.com/us-and-israel-launch-major-airstrikes-at-iranian-leaders-weapons-sites-iran-fires-ballistic-missile-salvos-at-israel/"
+      ],
+      [
+       "ABC News",
+       "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait?id=139085063&entryId=139303005"
+      ]
+     ]
+    ],
+    [
+     146,
+     "What Congress says about Iran",
+     "Republican Senators John Thune and Tom Cotton back the strikes. Democrats take control of Congress on Sunday, January 3, and plan a vote on ending the war early in the week. On December 10 the House voted 213 to 208 to tell the president to pull out. With clips of Brian Mast of Florida, a Republican; Gregory Meeks of New York, a Democrat; and Erin Houchin of Indiana, a Republican, in the Speaker's chair. Hakeem Jeffries is expected to be the next Speaker. Recorded about 4 a.m.",
+     [
+      [
+       "Axios",
+       "https://www.axios.com/2027/01/01/trump-iran-strikes-congress-reaction-war-powers"
+      ],
+      [
+       "House floor, December 10",
+       "https://live.house.gov/?date=2026-12-10"
+      ],
+      [
+       "House floor, December 31",
+       "https://live.house.gov/?date=2026-12-31"
+      ]
+     ]
+    ],
+    [
+     239,
+     "Flooding around Los Angeles",
+     "Firefighters in Los Angeles County went out on at least 34 rescues on Friday, Fox 11 reports. The water carried off two mobile homes in Santa Clarita, and Crystal Lake got more than 22 inches of rain in five days. About 300 evacuation orders were still in place at last report. A weaker storm is due Sunday.",
+     []
+    ],
+    [
+     283,
+     "The Rose Parade and the Rose Bowl are both today",
+     "Weather pushed both off New Year's Day, which had never happened before. Saturday, January 2: the Rose Parade is at 11 a.m. Eastern on NBC, and the Rose Bowl, Texas against Wake Forest, is at 4 p.m. Eastern on ABC. Both schools pulled their marching bands out of the parade because of the game.",
+     []
+    ],
+    [
+     329,
+     "West Michigan weather",
+     "Mostly sunny today, high near 39, down to about 25 tonight. Sunday looks about the same, near 41 and a little breezier, says the National Weather Service.",
+     []
+    ],
+    [
+     355,
+     "Cannonsburg is open",
+     "Cannonsburg Ski Area opened for the season on Friday, after a late start that day, Wood TV reports. Check their page before you go.",
+     []
+    ],
+    [
+     366,
+     "Michigan's new governor",
+     "Jocelyn Benson, a Democrat, was sworn in on Friday in Lansing. Her lieutenant governor is Winnie Brinks, from Grand Rapids. It's the first time two women have held those two jobs at once in Michigan. Benson told Wood TV she'll govern from the middle. Republican Roger Hauck congratulated her and hopes she'll reject \"extreme partisanship\".",
+     [
+      [
+       "ClickOnDetroit",
+       "https://www.clickondetroit.com/news/local/2027/01/01/jocelyn-benson-sworn-in-as-michigan-governor/"
+      ]
+     ]
+    ],
+    [
+     401,
+     "Last day for Unseen Oceans",
+     "Grand Rapids Public Museum, today, Saturday, January 2, 10 to 5. $16 for adults, or $10 if you live in Kent County.",
+     []
+    ],
+    [
+     414,
+     "Lions and Bears on Sunday",
+     "They play in Chicago on Sunday, January 3, for the division.",
+     []
+    ],
+    [
+     428,
+     "Five states declare hacking emergencies",
+     "Virginia's Governor Abigail Spanberger signed hers on New Year's Eve, after Maryland, Missouri, Kansas and Wyoming. Hackers got into Virginia's social services systems on December 24 and 25 and reached personal information and food benefit card details. The order lasts 45 days and allows up to $12 million and National Guard help. A.I. makes attacks like this easier, but nothing we read showed it did the Virginia break-in. What you can do: freeze your credit (it's free), use a different password for each state account, and don't tap links in texts about benefits.",
+     [
+      [
+       "HotHardware",
+       "https://hothardware.com/news/five-us-states-declare-state-of-emergency-over-escalating-ai-cyberattacks"
+      ]
+     ]
+    ],
+    [
+     553,
+     "A higher tariff on Canadian cars",
+     "The president is raising it from 25% to 35%, and it will reach some Canadian parts that used to be protected. Trucks are left out. For a typical Canadian car the real rate goes from about 12.5% to about 17.5%, says Al Jazeera. There's no start date yet. Canada's prime minister, Mark Carney, calls it \"entirely unjustified\". The president also said, \"We'll probably make a deal with Canada.\"",
+     [
+      [
+       "Al Jazeera",
+       "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war"
+      ]
+     ]
+    ],
+    [
+     668,
+     "OpenAI's 55 math papers",
+     "OpenAI says its A.I. wrote them, and that they solve some famous hard problems, including one about prime numbers. We couldn't find anybody outside the company who has confirmed that. OpenAI calls them \"raw research data\". Our scripts are written by Claude, made by Anthropic, an OpenAI competitor.",
+     []
+    ],
+    [
+     739,
+     "Games: a very full January 28",
+     "Out Thursday, January 28: Metroid Ravenous (Switch 2 only), the horror game Until Dawn 2 (PlayStation 5), and Witchbrook, where you go to a college for witches.",
+     [
+      [
+       "GameSpot",
+       "https://www.gamespot.com/articles/the-biggest-new-game-releases-of-january-2027/"
+      ]
+     ]
+    ],
+    [
+     782,
+     "Games: Cat Secretary",
+     "You're a cat who climbs the corporate ladder by day, and sneaks around at night to stop the place from being automated by A.I. Out January 20 on PC.",
+     [
+      [
+       "GameSpot",
+       "https://www.gamespot.com/articles/the-biggest-new-game-releases-of-january-2027/"
+      ]
+     ]
+    ],
+    [
+     806,
+     "Good news: Harley gets home",
+     "Harley, an older dog with three legs, was stuck in a drainage channel in San Antonio. It took three animal care officers to bring him up, KENS 5 reports, and he's back with his family.",
+     []
+    ],
+    [
+     868,
+     "The Tea: Val Chmerkovskiy and the intruders",
+     "The Dancing with the Stars pro shared security video from December. He says two men were breaking in while his family was asleep, and it shows him chasing them with a gun and no clothes on. \"I sleep commando,\" he wrote. We saw no report of anyone being hurt. His wife is Jenna Johnson, also a pro on the show.",
+     [
+      [
+       "Yahoo",
+       "https://www.yahoo.com/entertainment/celebrity/articles/em-dwts-em-val-chmerkovskiy-183800447.html"
+      ]
+     ]
+    ],
+    [
+     933,
+     "The Tea: Carl Radke has somebody new",
+     "The Summer House star posted a cozy New Year's Eve picture with Kirsten Robinson, an author, Reality Blurb reports. He used to be engaged to Lindsay Hubbard; they're good friends now.",
+     [
+      [
+       "Reality Blurb",
+       "https://realityblurb.com/"
+      ]
+     ]
+    ],
+    [
+     971,
+     "The Tea: Lindsay Hubbard's memoir",
+     "It's called Activated, and it comes out May 18, 2027.",
+     [
+      [
+       "Us Weekly on Yahoo",
+       "https://www.yahoo.com/entertainment/articles/breaking-down-top-20-must-150041834.html"
+      ]
+     ]
+    ],
+    [
+     983,
+     "The Tea: how Andy Cohen met Kevin",
+     "They met at a friend's Fourth of July party in 2025, and Cohen almost didn't go. He says that on their first date he thought, \"I think that's my husband.\"",
+     []
+    ],
+    [
+     1015,
+     "The Tea: New Year's resolutions",
+     "Venita Aspen of Southern Charm says her word for the year is \"delusion\". Ryan Seacrest wants to put his phone down and be more present. He said so on Instagram.",
+     []
+    ],
+    [
+     1045,
+     "The Tea: The Traitors",
+     "The British version, with Claudia Winkleman and 23 players, was due back on the BBC on January 1. We haven't seen a U.S. date for it. The American one is back January 14 on Peacock.",
+     [
+      [
+       "Us Weekly on Yahoo",
+       "https://www.yahoo.com/entertainment/articles/breaking-down-top-20-must-150041834.html"
+      ]
+     ]
+    ],
+    [
+     1070,
+     "The Tea: dates for 2027",
+     "Jay-Z plays the Super Bowl halftime show on February 14. Conan O'Brien hosts the Oscars on March 14. The last season of The Morning Show starts March 31. The Met Gala is May 3. Shrek 5 comes out June 30, and Zendaya is expected to play Shrek's daughter.",
+     [
+      [
+       "Us Weekly on Yahoo",
+       "https://www.yahoo.com/entertainment/articles/breaking-down-top-20-must-150041834.html"
+      ]
+     ]
+    ],
+    [
+     1121,
+     "The Tea: Real Housewives of Beverly Hills",
+     "Tracy Tutor, from Million Dollar Listing, is joining, and Leah Remini is going to be on it, too. No date yet.",
+     [
+      [
+       "Us Weekly on Yahoo",
+       "https://www.yahoo.com/entertainment/articles/breaking-down-top-20-must-150041834.html"
+      ]
+     ]
+    ],
+    [
+     1146,
+     "The Tea: Dolly Parton",
+     "She is the grand marshal of today's Rose Parade, an honor given after she died. Dolly: A True Original Musical, about her life, opens on Broadway on January 19.",
+     [
+      [
+       "Us Weekly on Yahoo",
+       "https://www.yahoo.com/entertainment/articles/breaking-down-top-20-must-150041834.html"
+      ]
+     ]
+    ],
+    [
+     1183,
+     "Theme: made with Google Gemini. Clips: U.S. House of Representatives",
+     "",
+     []
+    ]
+   ]
+  },
+  {
    "id": "2027-01-01",
    "date": "Friday, January 1",
    "length": "21:17",
